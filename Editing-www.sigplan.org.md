@@ -5,7 +5,13 @@ This repo is the SIGPLAN webpages, <http://www.sigplan.org>. Editorial control r
 There are two ways of providing updates to the website
 
  * Providing a github "Pull Request" to this repo.
- * Requesting that the SIGPLAN make a specific change.
+ * Requesting via email that the SIGPLAN make a specific change.
+
+The first is preferable for larger changes; the second can be used for fixing typos, updating lists, and other smaller updates.
+
+### How to make a Pull Request
+
+
 
 
 
