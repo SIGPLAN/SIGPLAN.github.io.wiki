@@ -1,6 +1,14 @@
 This repo is the SIGPLAN webpages, <http://www.sigplan.org>.
 
-Editorial control remain with the SIGPLAN Information Director (<mailto:infodir_sigplan@acm.org>).
+Editorial control remain with the SIGPLAN Information Director (<mailto:infodir_sigplan@acm.org>). The SIGPLAN  Information Director does not grant write access to this repo; instead the github capabilities are used to provide new content, or updates to existing content.
+
 
 The pages are automatically reflect to the site <http://sigplan.github.io/>, and after further review, are pushed
 to <http://www.sigplan.org> using an `rsync` script. The <http://www.sigplan.org> pages are hosted by the ACM.
+
+### Update the sigplan.org web content
+
+
+
+
+
