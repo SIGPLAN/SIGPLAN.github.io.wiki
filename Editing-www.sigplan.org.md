@@ -11,6 +11,9 @@ The first is preferable for larger changes; the second can be used for fixing ty
 
 ### How to make a Pull Request
 
+ * First, fork the repo. There is a button from this near the top right-hand corner.
+ * Second, change the markdown file (with a md suffix) that corresponds to the html you wish to change.
+   You can also do this on github, by clicking on the file, and clicking edit.
 
 
 
