@@ -27,7 +27,11 @@ with minor edits. If there is an issue, the ID will inform you. Most updates eit
 with no problems, or get pushed to <http://sigplan.github.io/> for review by the author,
 before going live on <http://www.sigplan.org>.
 
+
 ### Other
+
+It is also possible to edit the pages offline; this is just a completely standard jekyll/github-pages repo.
+Again, the push mechanism should be used to send changes.
 
 If you see something wrong with the page, you can always create a issue in this repo.
 
