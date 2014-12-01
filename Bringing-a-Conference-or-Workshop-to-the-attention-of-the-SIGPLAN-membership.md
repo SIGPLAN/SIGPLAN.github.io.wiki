@@ -17,4 +17,3 @@ https://docs.google.com/forms/d/1bYN9FtloQlMRwxVZGozSwUnqquPl2ir9CTHr9uQbVSg/vie
 
 Thanks!
 
-Andy Gill
